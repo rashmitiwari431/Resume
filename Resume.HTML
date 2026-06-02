@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rashmi Tiwari | Social Media Manager</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#f8fafc;
+    color:#1f2937;
+    line-height:1.7;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+header{
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+    color:white;
+    padding:80px 0;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.hero-text h1{
+    font-family:'Poppins',sans-serif;
+    font-size:3.5rem;
+    margin-bottom:10px;
+}
+
+.hero-text h2{
+    font-weight:400;
+    opacity:0.9;
+}
+
+.contact{
+    margin-top:25px;
+}
+
+.contact p{
+    margin-bottom:8px;
+}
+
+.contact a{
+    color:white;
+    text-decoration:none;
+}
+
+.contact a:hover{
+    text-decoration:underline;
+}
+
+nav{
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav li{
+    margin:15px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#1f2937;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:#2563eb;
+}
+
+.section{
+    padding:70px 0;
+}
+
+.section h2{
+    font-family:'Poppins',sans-serif;
+    font-size:2rem;
+    margin-bottom:30px;
+    color:#2563eb;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.06);
+    margin-bottom:25px;
+}
+
+.card h3{
+    margin-bottom:8px;
+}
+
+.date{
+    color:#6b7280;
+    font-size:0.95rem;
+    margin-bottom:15px;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.card li{
+    margin-bottom:8px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.skill{
+    background:white;
+    padding:15px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.05);
+    font-weight:500;
+}
+
+.portfolio-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.portfolio-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.06);
+    transition:0.3s;
+}
+
+.portfolio-card:hover{
+    transform:translateY(-5px);
+}
+
+.portfolio-card h3{
+    margin-bottom:10px;
+}
+
+.portfolio-card p{
+    margin-bottom:15px;
+}
+
+.portfolio-card a{
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:600;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+@media(max-width:768px){
+    .hero-text h1{
+        font-size:2.5rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container hero">
+        <div class="hero-text">
+            <h1>Rashmi Tiwari</h1>
+            <h2>Social Media Manager</h2>
+
+            <div class="contact">
+                <p>📍 Lucknow, Uttar Pradesh</p>
+                <p>📞 7459859536</p>
+                <p>✉️ tiwari.rashmi2277@gmail.com</p>
+
+                <!-- Replace with your actual LinkedIn URL -->
+                <p>
+                    🔗 <a href="
+https://www.linkedin.com/in/rashmi-tiwari-206140206">
+                        LinkedIn Profile
+                    </a>
+                </p>
+            </div>
+        </div>
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#education">Education</a></li>
+    </ul>
+</nav>
+
+<section id="experience" class="section">
+    <div class="container">
+        <h2>Work Experience</h2>
+
+        <div class="card">
+            <h3>Social Media Manager | Minakshi Investment</h3>
+            <p class="date">September 2025 – Present</p>
+            <ul>
+                <li>Managed content across LinkedIn, Instagram, Facebook, and X to drive engagement and brand visibility.</li>
+                <li>Planned and executed monthly content calendars with platform-specific content and captions.</li>
+                <li>Monitored social media trends and optimized content strategy to improve reach and engagement.</li>
+                <li>Tracked performance metrics and analyzed insights to enhance content effectiveness.</li>
+                <li>Managed Meta paid ads and executed end-to-end campaigns, from creative design to content publishing.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Freelance Content Manager | Content Ninja</h3>
+            <p class="date">September 2021 – December 2021</p>
+            <ul>
+                <li>Managed content creation, editing, and publishing workflows.</li>
+                <li>Maintained brand voice consistency across client accounts.</li>
+                <li>Delivered projects on schedule while managing multiple clients.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Content Writing Intern | Kidadl</h3>
+            <p class="date">May 2021 – August 2021</p>
+            <ul>
+                <li>Created audience-focused content aligned with brand goals.</li>
+                <li>Conducted audience, competitor, and keyword research.</li>
+                <li>Assisted with editorial planning and content management.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="section">
+    <div class="container">
+        <h2>Skills</h2>
+
+        <div class="grid">
+            <div class="skill">Social Media Management</div>
+            <div class="skill">Content Strategy</div>
+            <div class="skill">Content Calendar Planning</div>
+            <div class="skill">Campaign Management & Paid Ads (Meta)</div>
+            <div class="skill">Community Management</div>
+            <div class="skill">Performance Analytics</div>
+            <div class="skill">Audience Engagement</div>
+            <div class="skill">Brand Communication</div>
+           <div class="skill">Creative Design & Copywriting</div>
+          
+        </div>
+    </div>
+</section>
+
+<section id="tools" class="section">
+    <div class="container">
+        <h2>Tools & Platforms</h2>
+
+        <div class="grid">
+            <div class="skill">Canva</div>
+            <div class="skill">Meta Business Suite</div>
+            <div class="skill">Microsoft Excel</div>
+            <div class="skill">LinkedIn</div>
+            <div class="skill">Instagram</div>
+           <div class="skill">Instagram Insights</div>
+            <div class="skill">Facebook</div>
+            <div class="skill">Google Analytics</div>
+            <div class="skill">Facebook Ads Manager</div>
+            <div class="skill">Adobe Express</div>
+        </div>
+    </div>
+</section>
+
+<section id="portfolio" class="section">
+    <div class="container">
+
+        <h2>Portfolio</h2>
+
+        <div class="portfolio-grid">
+
+            <div class="portfolio-card">
+                <h3>Minakshi Investment Social Media Growth</h3>
+
+                <p>
+                    Developed and managed the company's social media presence
+                    across LinkedIn, Instagram and Facebook. Planned content,
+                    created creatives and monitored performance metrics.
+                </p>
+
+                <a href="https://in.linkedin.com/company/minakshi-investment" target="_blank">
+                    View Project →
+                </a>
+            </div>
+
+            <div class="portfolio-card">
+                <h3>Founder Personal Branding Campaign</h3>
+
+                <p>
+                    Built a LinkedIn content strategy focused on audience growth,
+                    thought leadership and engagement.
+                </p>
+
+                <a href="https://www.linkedin.com/in/sunil-kumar-sharma-mfd " target="_blank">
+                    View Project →
+                </a>
+            </div>
+
+        <div class="card" style="margin-top:40px;">
+            <h3>Project Links</h3>
+
+            <br>
+
+            <ul>
+          
+
+                <li>
+                    <a href="https://www.facebook.com/profile.php?id=61575436695463"
+                       target="_blank">
+Facebook Account Managed
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://YOUR-GOOGLE-DRIVE-LINK"
+                       target="_blank">
+                       Social Media Case Study
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://drive.google.com/drive/folders/1AbkWPS1Yqt71pO4PBwh8pFh8IJHvyLQS?usp=sharing"
+                       target="_blank">
+                       Canva Creative Portfolio
+                    </a>
+                </li>
+
+          
+
+              
+
+    </div>
+</section>
+<section id="education" class="section">
+    <div class="container">
+        <h2>Education</h2>
+
+        <div class="card">
+            <h3>B.A. (Hons.) English</h3>
+            <p><strong>Swami Shraddhanand College, University of Delhi</strong></p>
+            <p class="date">July 2018 – May 2021</p>
+            <p>
+                Developed strong analytical thinking, academic writing,
+                communication, and research skills through the study of
+                literature and critical theory.
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Rashmi Tiwari | Social Media Manager</p>
+</footer>
+
+</body>
+</html>
